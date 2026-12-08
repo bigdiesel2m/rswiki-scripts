@@ -1,5 +1,6 @@
 ## Batching script for roughly grouping objects into different ObjectLocLine templates
-## Input jsons found at https://mejrs.github.io/data_osrs/locations/30188.json and such
+## Input jsons found at https://raw.githubusercontent.com/mejrs/data_osrs/refs/heads/master/locations/30188.json and such
+## Default output sets mapID to -1, which is the entire world, but for overworld stuff it's better to set it to 0 instead
 
 import json
 import requests
