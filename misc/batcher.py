@@ -5,8 +5,8 @@ import json
 import requests
 
 # configuration paramaters
-ids = [21026]
-name = 'Guitar'
+ids = [34795,34796,34798,34800,34801,34802]
+name = 'Ruined Pillar'
 type = 'obj'
 threshold = 0 # threshold for multi-chunk batches; set to 0 for separate chunks
 outtype = 'locline' # set to 'locline' for locline output, otherwise outputs standard map
@@ -30,7 +30,7 @@ def check_super(batch):
 	return None
 
 def get_json(id, type):
-	response = requests.get('https://mejrs.github.io/data_osrs/locations/' + str(id) + '.json')
+	response = requests.get('https://raw.githubusercontent.com/mejrs/data_osrs/refs/heads/master/locations/' + str(id) + '.json')
 	if response.status_code == 200:
 		return response.json()
 	else:
